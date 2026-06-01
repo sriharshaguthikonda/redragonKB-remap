@@ -1,0 +1,25 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/redragonKB-remap",
+    "generatedAt":  "2026-06-01T06:11:07.4210882Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  2,
+    "totalBytes":  63635,
+    "maps":  [
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/origin/main",
+                     "commit":  "6906801a3024da40cec58ea0d77f451d8d0948ca",
+                     "path":  ".repo-intel/branches/remote-origin/main__6906801a3024/repo-map-full.json",
+                     "bytes":  19964
+                 },
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/upstream/main",
+                     "commit":  "367a2e25aa43b2427c0565e1727df55812718d37",
+                     "path":  ".repo-intel/branches/remote-upstream/main__367a2e25aa43/repo-map-full.json",
+                     "bytes":  37230
+                 }
+             ]
+}
